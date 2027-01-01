@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy - Discord Archiver</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="What Discord Archiver reads, keeps and shares.">
+<style>
+body{font:1.1rem/1.6 system-ui,sans-serif;max-width:45rem;margin:auto;padding:1rem;color:#1a1a1a;background:#fff}
+a{color:#0645ad}a:focus{outline:3px solid #b35c00;outline-offset:2px}li{margin:.4rem 0}
+@media(prefers-color-scheme:dark){body{color:#eee;background:#161616}a{color:#8ab4ff}a:focus{outline-color:#ffb066}}
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy policy for Discord Archiver</h1>
+<p>Last updated: 1 January 2027</p>
+<p>Discord Archiver is a Discord bot that saves a copy of a Discord server, or of chosen channels, to the Google Drive of the person who connects it. This policy covers the copy of the bot run by the owner of this website, called the operator here. If someone else runs their own copy, they are responsible for it.</p>
+<h2>In short</h2>
+<ul>
+<li>The archive goes into the connected person's own Google Drive. The bot's server keeps no copy of it.</li>
+<li>In Google Drive, the bot can reach only the files and folders it made itself.</li>
+<li>Nothing is sold, used for advertising, or used to train artificial intelligence.</li>
+</ul>
+<h2>Google data</h2>
+<h3>What the bot can access</h3>
+<p>The bot asks for one Google permission, called drive.file. It covers only files and folders that the bot created in your Google Drive. The bot does not ask Google for your name, email address, contacts or any other file.</p>
+<h3>How the bot uses it</h3>
+<ul>
+<li>It creates the archive's folders and files, and updates them when there are new messages.</li>
+<li>It reads its own files to find out what is already saved and to rebuild pages.</li>
+</ul>
+<h3>What the bot keeps</h3>
+<p>When you connect Google Drive, Google gives the bot a sign-in token. The bot keeps it in an encrypted file on its server, so that you don't have to sign in for every run. It also keeps the ID numbers of the archive's main folders and its record file there.</p>
+<h3>Who it is shared with</h3>
+<p>Nobody. The token is sent only to Google, to reach your Drive. The operator does not open the files in your Drive, unless you ask for help with a problem and agree to it.</p>
+<p>Discord Archiver's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+<h2>Discord data</h2>
+<h3>What goes into the archive</h3>
+<p>The server's owner chooses what the bot reads:</p>
+<ul>
+<li><strong>The whole server:</strong> every channel that the bot has permission to read, including channels made later.</li>
+<li><strong>A list of channels:</strong> only the channels on the list.</li>
+</ul>
+<p>Both include threads and forum posts, also closed ones, and private threads that the bot has access to. The bot never reads messages in the channel used for its commands, or in channels that the owner has left out.</p>
+<p>The bot saves this to the connected Google Drive:</p>
+<ul>
+<li>The text, date and time of each message, and whether it was edited or pinned.</li>
+<li>The display name and Discord ID number of the person who wrote it.</li>
+<li>Attachments, link previews, sticker names, polls and the number of each reaction.</li>
+<li>The names of the server, its channels, categories, threads and forum posts, and forum tags.</li>
+</ul>
+<p>Messages and files pass through the memory of the bot's server on their way to Google Drive. They are not saved on its disk.</p>
+<h3>What the bot keeps on its server</h3>
+<ul>
+<li>The ID numbers of the server, the channel used for commands, and the channels that were chosen or left out, and whether the whole server is archived.</li>
+<li>The Discord usernames and ID numbers of the people the owner has allowed to use the bot.</li>
+<li>A technical log of starts and faults. It can contain server ID numbers and error details. The bot does not write messages or Google sign-ins to it.</li>
+</ul>
+<p>The first two are in the same encrypted file as the Google token.</p>
+<h2>Who can see an archive</h2>
+<p>The archive belongs to the person whose Google Drive holds it. They decide who sees it, how long it is kept and when it is deleted. Deleting a message in Discord, or leaving out a channel later, does not remove what an archive already has.</p>
+<p>If your messages are in an archive and you want them removed, ask the owner of that Discord server.</p>
+<h2>Other companies involved</h2>
+<p>The bot works through Discord and Google Drive, and runs on a rented server. Discord and Google handle data under their own privacy policies. This website is hosted by GitHub, which may log visits under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>. The website itself sets no cookies and has no tracking.</p>
+<h2>How to stop and delete your data</h2>
+<ul>
+<li>Run /archive disconnect in Discord. The bot deletes its copy of your Google sign-in token.</li>
+<li>Remove Discord Archiver from <a href="https://myaccount.google.com/connections">your Google Account's connections page</a>. This cancels the permission at Google.</li>
+<li>Delete the archive folder in Google Drive if you no longer want the archive.</li>
+<li>Get in touch, as described under Contact below, to have your server's remaining settings deleted from the bot's server.</li>
+</ul>
+<h2>Changes to this policy</h2>
+<p>If the bot starts to handle data in a new way, this page is updated first, with a new date at the top.</p>
+<h2>Contact</h2>
+<p>To get in touch, <a href="https://github.com/nevnodev/Archivecord/issues">open an issue on the Discord Archiver GitHub page</a>. You need a free GitHub account. Issues are public, so please leave out private details such as messages, email addresses and passwords.</p>
+</main>
+<footer>
+<p><a href="index.html">Discord Archiver home page</a></p>
+<p>Discord Archiver is a private project. It is not made or approved by Discord or Google.</p>
+</footer>
+</body>
+</html>
