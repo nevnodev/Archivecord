@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discord Archiver</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="A private Discord bot that saves a server to your own Google Drive.">
+<style>
+body{font:1.1rem/1.6 system-ui,sans-serif;max-width:45rem;margin:auto;padding:1rem;color:#1a1a1a;background:#fff}
+a{color:#0645ad}a:focus{outline:3px solid #b35c00;outline-offset:2px}li{margin:.4rem 0}
+@media(prefers-color-scheme:dark){body{color:#eee;background:#161616}a{color:#8ab4ff}a:focus{outline-color:#ffb066}}
+</style>
+</head>
+<body>
+<main>
+<h1>Discord Archiver</h1>
+<p>Discord Archiver is a Discord bot that saves a copy of a Discord server, or of chosen channels, to the Google Drive of the person who connects it. The copy is a set of web pages that open in any browser, work without internet, and are built for keyboards and screen readers.</p>
+<p>It is a small private bot for its operator and a few friends. It only works in Discord servers that the operator has approved.</p>
+<h2>What it does</h2>
+<ul>
+<li>Saves the messages, attachments and link previews of the whole server, or of the channels that the server's owner chose. This includes threads and forum posts.</li>
+<li>Adds only what is new each time it runs. People start it with a command, or switch on automatic backups, which run every seven days and are off at first.</li>
+<li>Updates messages that were edited, and erases messages deleted in Discord 30 days after it notices. The <a href="privacy.html#deleted">privacy policy</a> explains the limits.</li>
+<li>Makes pages for each month, pages with all messages, and a search page.</li>
+<li>Takes commands only from the server's owner and the people the owner has allowed.</li>
+</ul>
+<h2>Why it asks for Google Drive access</h2>
+<p>The archive is kept in your own Google Drive, so the bot needs permission to put it there. It asks for one permission, which lets it see, change and delete only the files and folders that it made itself. It cannot see anything else in your Drive.</p>
+<p>The bot uses this permission to create the archive folder, add new messages and files to it, and read its own record of what is already saved.</p>
+<h2>How to stop</h2>
+<p>Run the command /archive disconnect in Discord, and the bot forgets your Google sign-in. You can also remove Discord Archiver from <a href="https://myaccount.google.com/connections">your Google Account's connections page</a>. The archive stays in your Drive until you delete it.</p>
+<h2>Privacy and contact</h2>
+<p>The <a href="privacy.html">privacy policy</a> explains what the bot reads, keeps and shares.</p>
+<p>To get in touch, <a href="https://github.com/YOUR-USERNAME/YOUR-REPOSITORY/issues">open an issue on the Discord Archiver GitHub page</a>. You need a free GitHub account. Issues are public, so please leave out private details such as messages, email addresses and passwords.</p>
+</main>
+<footer>
+<p><a href="privacy.html">Privacy policy</a></p>
+<p>Discord Archiver is a private project. It is not made or approved by Discord or Google.</p>
+</footer>
+</body>
+</html>

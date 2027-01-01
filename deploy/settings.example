@@ -1,0 +1,10 @@
+# Type each value straight after the equals sign, with no spaces or quotation marks.
+# Bot token, from the Bot page of the Discord developer portal.
+DISCORD_TOKEN=
+# Client ID and client secret, from the Google Cloud console.
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
+# Server ID numbers that may use the bot, separated by commas.
+APPROVED_SERVERS=
+# Filled in by the installer, or make one with: python -m archiver.newkey. Do not change it later.
+SETTINGS_KEY=

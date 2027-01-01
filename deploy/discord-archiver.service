@@ -1,0 +1,34 @@
+[Unit]
+Description=Discord archive bot
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+User=discord-archiver
+WorkingDirectory=/opt/discord-archiver
+EnvironmentFile=/etc/discord-archiver.env
+ExecStart=/opt/discord-archiver/venv/bin/python -m archiver
+StateDirectory=discord-archiver
+StateDirectoryMode=0700
+Restart=on-failure
+RestartSec=60
+
+# Keeps the bot small and low in priority, so it can share a machine with other programs.
+MemoryHigh=220M
+MemoryMax=300M
+MemorySwapMax=0
+OOMScoreAdjust=900
+Nice=10
+CPUWeight=20
+IOWeight=20
+
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+
+[Install]
+WantedBy=multi-user.target
