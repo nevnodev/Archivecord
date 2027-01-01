@@ -44,6 +44,7 @@ a{color:#0645ad}a:focus{outline:3px solid #b35c00;outline-offset:2px}li{margin:.
 <li><strong>A list of channels:</strong> only the channels on the list.</li>
 </ul>
 <p>Both include threads and forum posts, also closed ones, and private threads that the bot has access to. The bot never reads messages in the channel used for its commands, or in channels that the owner has left out.</p>
+<p>The bot reads when one of the people allowed to use it starts a run. They can also switch on automatic backups, which do the same every seven days without anyone starting them, and try again sooner if one fails. Automatic backups are off until someone switches them on.</p>
 <p>The bot saves this to the connected Google Drive:</p>
 <ul>
 <li>The text, date and time of each message, and whether it was edited or pinned.</li>
@@ -56,9 +57,10 @@ a{color:#0645ad}a:focus{outline:3px solid #b35c00;outline-offset:2px}li{margin:.
 <ul>
 <li>The ID numbers of the server, the channel used for commands, and the channels that were chosen or left out, and whether the whole server is archived.</li>
 <li>The Discord usernames and ID numbers of the people the owner has allowed to use the bot.</li>
+<li>Whether automatic backups are on, when the last complete backup was, details of failed tries and the next one, and the names of channels the bot could not read.</li>
 <li>A technical log of starts and faults. It can contain server ID numbers and error details. The bot does not write messages or Google sign-ins to it.</li>
 </ul>
-<p>The first two are in the same encrypted file as the Google token.</p>
+<p>All of these except the log are in the same encrypted file as the Google token.</p>
 <h2>Who can see an archive</h2>
 <p>The archive belongs to the person whose Google Drive holds it. They decide who sees it, how long it is kept and when it is deleted. Deleting a message in Discord, or leaving out a channel later, does not remove what an archive already has.</p>
 <p>If your messages are in an archive and you want them removed, ask the owner of that Discord server.</p>
@@ -66,7 +68,7 @@ a{color:#0645ad}a:focus{outline:3px solid #b35c00;outline-offset:2px}li{margin:.
 <p>The bot works through Discord and Google Drive, and runs on a rented server. Discord and Google handle data under their own privacy policies. This website is hosted by GitHub, which may log visits under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>. The website itself sets no cookies and has no tracking.</p>
 <h2>How to stop and delete your data</h2>
 <ul>
-<li>Run /archive disconnect in Discord. The bot deletes its copy of your Google sign-in token.</li>
+<li>Run /archive disconnect in Discord. The bot deletes its copy of your Google sign-in token, and automatic backups can no longer run.</li>
 <li>Remove Discord Archiver from <a href="https://myaccount.google.com/connections">your Google Account's connections page</a>. This cancels the permission at Google.</li>
 <li>Delete the archive folder in Google Drive if you no longer want the archive.</li>
 <li>Get in touch, as described under Contact below, to have your server's remaining settings deleted from the bot's server.</li>
